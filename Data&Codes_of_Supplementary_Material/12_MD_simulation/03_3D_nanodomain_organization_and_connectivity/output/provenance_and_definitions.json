@@ -1,0 +1,120 @@
+{
+  "version": "v007",
+  "datasets": {
+    "MD": {
+      "domains": 74,
+      "pairs": 381,
+      "cross_domain_face_bonds": 16610,
+      "visible_sites": 20396,
+      "hidden_interface_sites": 16583,
+      "hidden_unassigned_sites": 0,
+      "visible_POP_min": -0.23028024020529214,
+      "visible_POP_max": 5.516202698769617,
+      "visible_color_clipped_below_0": 142,
+      "visible_color_clipped_above_vmax": 243,
+      "core_source": "frozen original seed-set centers",
+      "site_position_rounding_nm": 1e-08
+    },
+    "EXP": {
+      "domains": 60,
+      "pairs": 234,
+      "cross_domain_face_bonds": 10130,
+      "visible_sites": 19079,
+      "hidden_interface_sites": 11354,
+      "hidden_unassigned_sites": 6546,
+      "visible_POP_min": -0.5190649353934688,
+      "visible_POP_max": 10.728413244584978,
+      "visible_color_clipped_below_0": 181,
+      "visible_color_clipped_above_vmax": 338,
+      "core_source": "frozen original seed-set centers",
+      "site_position_rounding_nm": 1e-08
+    }
+  },
+  "position_frame": "shared experimental sampling lattice",
+  "origin_source_nm": [
+    13.797969113679946,
+    15.901284632307238,
+    13.285924081325097
+  ],
+  "origin_basal_sites": 1626,
+  "basis_columns": [
+    [
+      0.7000812647916969,
+      -0.7125714249275825,
+      -0.0461322779009706
+    ],
+    [
+      -0.030742611212586497,
+      0.03446773403408513,
+      -0.9989328641937792
+    ],
+    [
+      0.7134010895306296,
+      0.7007524096906338,
+      0.0022239085593386983
+    ]
+  ],
+  "EXP_original_seed_sites": 1695,
+  "adjacency": "unordered domain pairs with directly occupied positive-label cross-domain 6-face bonds; fixed before masking/displacement",
+  "hidden_interface": "both endpoints of occupied 6-face bonds between different positive labels; label 0 hidden separately",
+  "displacement": "point_new=point_relative+a*core_relative; core_new=(1+a)*core_relative",
+  "shared_controls": [
+    "factor",
+    "color",
+    "pointSize",
+    "pointEdgeColor",
+    "pointEdgeWidth",
+    "pointOpacity",
+    "pointEdgeOpacity",
+    "lineStyle",
+    "lineWidth",
+    "body",
+    "edges",
+    "cores",
+    "numbers",
+    "axes"
+  ],
+  "axes_visibility": {
+    "default": true,
+    "shared_across_scenes": true,
+    "includes": [
+      "axes",
+      "titles",
+      "ticks",
+      "grid"
+    ],
+    "export_follows_current_state": true
+  },
+  "point_alpha_rule": "fill RGBA alpha=pointOpacity; edge RGBA alpha=pointEdgeOpacity (independent); marker and trace global multipliers remain 1; independent opaque POP colorbar",
+  "view_sync": {
+    "events": [
+      "plotly_relayouting",
+      "plotly_relayout"
+    ],
+    "shared": [
+      "camera",
+      "orthographic aspectratio zoom",
+      "axis ranges"
+    ],
+    "independent_domain_ids": true
+  },
+  "POP": {
+    "gamma": 0.3333333333333333,
+    "range": [
+      0,
+      4.63086679087696
+    ],
+    "upper_limit": "pooled 99th percentile from all MD+EXP source sites (same as v003)",
+    "clipping_only_affects_color": true
+  },
+  "source_sha256": {
+    "Exp_structrual_data.mat": "34a13785bc32dc8f4588ecd6079f8c7b85d868815ba678a1ad861517d920edef",
+    "growth_seeds.mat": "61d41a9f4d34e492bb357332d274816aad4a87fd2f19d857d8bb88dc989d3ee5",
+    "idx_zyx_matches.mat": "17f3fd494c9c1be2a0f14e2b162fa9764491678d3d67aeb64f21f956b03a94ba",
+    "Model_output_02_Final_model.mat": "88152693f203005ee07474a186a284db9fa0b64f0df761598255395b40bd69e5",
+    "PMN30PT_Domains.mat": "4d5096ac5f309402d2b33856e1aa95ac48e379c2d3ba940cbb004fa0ae61c45f",
+    "pmnpt_polar.tiff": "fb1756e58c95593a7beecbb31e004938b778d0c5532fe99177d092d4258f7870",
+    "view_geometry.json": "2ad9ffe8ec7fb46520f865f62bb91fcf982987eb5b81d9390f5fc91a02eecfdd"
+  },
+  "browser_render_verified": false
+}

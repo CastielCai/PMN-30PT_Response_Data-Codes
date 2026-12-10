@@ -19,6 +19,7 @@ Chen Cai<sup>1,2†</sup>, Pan Chen<sup>1†</sup>, Yuxuan Liao<sup>3†</sup>, 
 - [Overview](#overview)
 - [System requirements](#system-requirements)
 - [Repository contents](#repository-contents)
+- [MD simulation analysis](#12-md-simulation-analysis)
 
 ## Overview
 
@@ -29,6 +30,7 @@ This repository contains the experimental tilt series, reconstructed volume, ato
 ## System requirements
 
 - **MATLAB.** The analyses in folders 08–11 were tested with MATLAB R2023b on Windows. They use Statistics and Machine Learning Toolbox, Optimization Toolbox, Curve Fitting Toolbox, and Signal Processing Toolbox. Image Processing Toolbox is used for image morphology in folder 05 and for optional seed detection in folder 08.
+- **Python (section 12).** The MD analyses use NumPy, SciPy, pandas, Matplotlib, tifffile, scikit-image, and Plotly. The installation command is given in section 12.
 - **Hardware.** The RESIRE reconstruction and projection-angle refinement routines in folders 02, 03, and 07 use CUDA MEX files and require a compatible NVIDIA GPU. The analyses in folders 08–11 run on a CPU using the deposited atomic model.
 - **Data download.** Clone the repository with Git Large File Storage (Git LFS) enabled to retrieve the MATLAB data files. In an existing clone, run `git lfs pull` from the repository root.
 
@@ -123,3 +125,35 @@ Run [main.m](./11_Interdomain_transition_analysis/Transition_widths/main.m) to m
 **Folder** [Angular_monotonicity](./11_Interdomain_transition_analysis/Angular_monotonicity/)
 
 Run [main.m](./11_Interdomain_transition_analysis/Angular_monotonicity/main.m) to calculate angular monotonicity from the net changes and total variation of the two angular fits in step 11.2. In `output/angular_monotonicity.mat`, `in_figure` selects the 233 pairs used in Fig. 4F, excluding D11–D14. The optional script [plot_results.m](./11_Interdomain_transition_analysis/Angular_monotonicity/plot_results.m) displays Fig. 4F.
+
+### 12. MD simulation analysis
+
+**Folder** [12_MD_simulation](./12_MD_simulation/)
+
+The analyses start from the time-averaged polarization vectors of 100,000 MD B sites in `pmnpt_polar.tiff` (last 1,000 frames). `idx_zyx_matches.mat` maps them to the 36,979 B sites sampled in the experiment. The scripts recompute the occupied-site Gaussian average over the 3 × 3 × 3 neighborhood. The experimental field is calculated from B-site displacements relative to the Pb-cage centroids using the [atomic model in section 06](./06_final_coordinates/Model_output_02_Final_model.mat). The common [input folder](./12_MD_simulation/input/) supplies the reviewed domain and core memberships in `PMN30PT_Domains.mat`, `growth_seeds.mat`, and `Exp_structrual_data.mat`, and the R6 display basis in `view_geometry.json`.
+
+Install the Python dependencies in the environment used to run section 12:
+
+```text
+python -m pip install numpy==2.3.5 scipy==1.16.3 pandas==2.3.3 matplotlib==3.10.6 tifffile==2025.10.4 scikit-image==0.25.2 plotly==6.3.0
+```
+
+Run `python src/main.py` from the corresponding analysis folder. Each entry reads the shared inputs and writes its results to its own `output/` folder. The archived response panels are included alongside the analysis outputs.
+
+#### 12.1 Experimental and MD polar-order statistics
+
+**Folder** [01_Experimental_and_MD_polar_order_statistics](./12_MD_simulation/01_Experimental_and_MD_polar_order_statistics/)
+
+This analysis compares normalized polar-vector magnitudes, nearest-neighbor angles, domain sizes, and connected orientational correlations over 1–12 lattice steps (Fig. R4). Outputs include the experiment and MD analysis arrays (`analysis_EXP.npz` and `analysis_MD.npz`), the descriptive statistics, the correlation table, and the comparison plot.
+
+#### 12.2 Intradomain POP profiles by domain size
+
+**Folder** [02_Intradomain_POP_profiles_by_domain_size](./12_MD_simulation/02_Intradomain_POP_profiles_by_domain_size/)
+
+This analysis measures POP as a function of distance from each nanodomain's core surface (Fig. R5). It groups the 74 MD nanodomains using size boundaries of 300, 600, and 1,000 sites, and calculates POP from the L1 magnitude of the local mean polar vector with the original global 99th-percentile cap. `default_POP_300_600_1000.csv` records all grouped bins, `displayed_statistics.csv` gives the displayed bins, and `point_inclusion_and_distance.csv` records per-site sampling.
+
+#### 12.3 Three-dimensional nanodomain organization and connectivity
+
+**Folder** [03_3D_nanodomain_organization_and_connectivity](./12_MD_simulation/03_3D_nanodomain_organization_and_connectivity/)
+
+This analysis constructs the 3D domain geometry and finds 234 experimental and 381 MD domain pairs that share a unit-cell face (Fig. R6). `neighbor_pairs_EXP_six_face.csv` and `neighbor_pairs_MD_six_face.csv` contain the pair lists. Open `output/MD74_EXP60_synchronized.html` locally to inspect the interactive comparison.
