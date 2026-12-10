@@ -1,0 +1,203 @@
+{
+  "pixel_size_pm": 30.79,
+  "projections": {
+    "01": {
+      "rigid_R": [
+        [
+          0.999999993308047,
+          -0.00011568883220422789
+        ],
+        [
+          0.00011568883220423251,
+          0.999999993308047
+        ]
+      ],
+      "rigid_t_pixel": [
+        0.6960563832610092,
+        -182.410835749581
+      ],
+      "rigid_rotation_deg": -0.006628481836885248,
+      "determinant": 1.0,
+      "n_pairs_total": 2358,
+      "statistics": {
+        "A": {
+          "n_pairs": 1284,
+          "rmsd_pm": 21.84680188639571,
+          "rmsd_pixel": 0.7095421203766064,
+          "mean_distance_pm": 18.589317479958016,
+          "median_distance_pm": 16.86878372540225,
+          "max_distance_pm": 96.48912152692357,
+          "mean_dx_pm": -3.975414508811973,
+          "mean_dy_pm": -8.524939473854452,
+          "sd_x_pm": 12.11812926199045,
+          "sd_y_pm": 15.564646650599157
+        },
+        "B": {
+          "n_pairs": 1074,
+          "rmsd_pm": 21.363131022963486,
+          "rmsd_pixel": 0.6938334206873493,
+          "mean_distance_pm": 18.568435702652447,
+          "median_distance_pm": 17.003842401664066,
+          "max_distance_pm": 74.42985281438105,
+          "mean_dx_pm": 4.752730194871005,
+          "mean_dy_pm": 10.191827080473363,
+          "sd_x_pm": 11.361106941637047,
+          "sd_y_pm": 14.182887874767637
+        }
+      },
+      "identity": {
+        "A": {
+          "lattice_offset_uv": [
+            32,
+            44
+          ],
+          "offset_votes": 1291,
+          "all_votes": 1291,
+          "n_model_columns": 1348,
+          "n_template_sites": 1291,
+          "n_mapped": 1291
+        },
+        "B": {
+          "lattice_offset_uv": [
+            31,
+            44
+          ],
+          "offset_votes": 1153,
+          "all_votes": 1153,
+          "n_model_columns": 1234,
+          "n_template_sites": 1153,
+          "n_mapped": 1153
+        }
+      },
+      "initial_alignment": {
+        "coarse_translation_xy": [
+          87,
+          -3
+        ],
+        "initial_centering_xy": [
+          -86.12929992090892,
+          -179.88084283106707
+        ],
+        "iterations": [
+          {
+            "iteration": 1,
+            "n_pairs": 2444,
+            "max_update_pixel": 0.30004640022877993
+          },
+          {
+            "iteration": 2,
+            "n_pairs": 2444,
+            "max_update_pixel": 5.684341886080802e-14
+          }
+        ]
+      },
+      "fit_alignment": "single common A+B proper rigid fit, equal weights, no residual rejection"
+    },
+    "05": {
+      "rigid_R": [
+        [
+          0.9999998074863258,
+          0.0006205056897532599
+        ],
+        [
+          -0.0006205056897532809,
+          0.9999998074863261
+        ]
+      ],
+      "rigid_t_pixel": [
+        5.298018473433672,
+        439.95259784419784
+      ],
+      "rigid_rotation_deg": 0.035552359468154326,
+      "determinant": 0.9999999999999999,
+      "n_pairs_total": 2075,
+      "statistics": {
+        "A": {
+          "n_pairs": 1343,
+          "rmsd_pm": 18.35020185975786,
+          "rmsd_pixel": 0.595979274431889,
+          "mean_distance_pm": 15.402489430780864,
+          "median_distance_pm": 14.009570891581157,
+          "max_distance_pm": 89.106905585991,
+          "mean_dx_pm": 1.5391118936395003,
+          "mean_dy_pm": 2.580556365375468,
+          "sd_x_pm": 9.382224678919242,
+          "sd_y_pm": 15.489345399072159
+        },
+        "B": {
+          "n_pairs": 732,
+          "rmsd_pm": 23.359868995571688,
+          "rmsd_pixel": 0.758683630905219,
+          "mean_distance_pm": 19.293541150160824,
+          "median_distance_pm": 16.127934642062925,
+          "max_distance_pm": 129.96447783918654,
+          "mean_dx_pm": -2.8238077502688546,
+          "mean_dy_pm": -4.734545353448093,
+          "sd_x_pm": 14.471305811626937,
+          "sd_y_pm": 17.509422999715316
+        }
+      },
+      "identity": {
+        "A": {
+          "lattice_offset_uv": [
+            32,
+            33
+          ],
+          "offset_votes": 1347,
+          "all_votes": 1347,
+          "n_model_columns": 1352,
+          "n_template_sites": 1347,
+          "n_mapped": 1347
+        },
+        "B": {
+          "lattice_offset_uv": [
+            31,
+            33
+          ],
+          "offset_votes": 1235,
+          "all_votes": 1235,
+          "n_model_columns": 1237,
+          "n_template_sites": 1261,
+          "n_mapped": 1236
+        }
+      },
+      "initial_alignment": {
+        "coarse_translation_xy": [
+          86,
+          2
+        ],
+        "initial_centering_xy": [
+          -81.16388049163743,
+          437.8455051468411
+        ],
+        "iterations": [
+          {
+            "iteration": 1,
+            "n_pairs": 2582,
+            "max_update_pixel": 0.792646868154975
+          },
+          {
+            "iteration": 2,
+            "n_pairs": 2582,
+            "max_update_pixel": 5.684341886080802e-14
+          }
+        ]
+      },
+      "fit_alignment": "single common A+B proper rigid fit, equal weights, no residual rejection"
+    }
+  },
+  "pooled": {
+    "A": {
+      "n_pairs": 2627,
+      "rmsd_pm": 20.135242406666357,
+      "mean_distance_pm": 16.96011684423479,
+      "median_distance_pm": 15.187690438613593
+    },
+    "B": {
+      "n_pairs": 1806,
+      "rmsd_pm": 22.194100500841976,
+      "mean_distance_pm": 18.86233226277212,
+      "median_distance_pm": 16.682345807607945
+    }
+  }
+}

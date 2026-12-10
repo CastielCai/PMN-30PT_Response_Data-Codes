@@ -1,0 +1,92 @@
+{
+  "files": [
+    {
+      "file": "src/Main_CutoffNetPolarization.py",
+      "target": "code/Main_CutoffNetPolarization.py",
+      "sha256": "d69f16ee51926acb8e0e16a79bf497531d8474ef00dd448e6e5f5300a0899025"
+    },
+    {
+      "file": "src/cutoff_report.py",
+      "target": "code/src/cutoff_report.py",
+      "sha256": "c7feea4e77945e768493ce6eb7425f227eadcffef87b60d27998b05bc7619bb5"
+    },
+    {
+      "file": "src/domain_polarization_figures.py",
+      "target": "code/src/domain_polarization_figures.py",
+      "sha256": "363ae911aa69893a5d67e0171d110bfb9b031b13f8902fdf4e7b0c3af45d3b4b"
+    },
+    {
+      "file": "src/net_polarization.py",
+      "target": "code/src/net_polarization.py",
+      "sha256": "a4882f9353e842a9f50c3e460179aedec35d894a978e12467d9b8eb2230f24cf"
+    },
+    {
+      "file": "src/overview_figures.py",
+      "target": "code/src/overview_figures.py",
+      "sha256": "5a69792263e586e24441b56d2dc55cdd80b70d413384d4a9c0e1342a3af37190"
+    },
+    {
+      "file": "input/PMN30PT_Domains.mat",
+      "target": "input/PMN30PT_Domains.mat",
+      "sha256": "2478c546275267095720bf0a1f0e489eac94a18125b1dcab3ca96276a73796be"
+    },
+    {
+      "file": "input/site_data.mat",
+      "target": "input/analysis_v1/output/site_data.mat",
+      "sha256": "8125e0720f1cb3c174ede4de9396c1a782d25df91e03a3e98362449b6bf870d5"
+    },
+    {
+      "file": "input/input__cutoff_Dcell.mat",
+      "target": "input/cutoff_Dcell.mat",
+      "sha256": "73365635dbd9d58dbe24e88ed351e0be9ad063fe449b9e06dac4b98113040890"
+    },
+    {
+      "file": "src/Fr_and_Lr_vs_diatance.m",
+      "target": "input/original/Fr_and_Lr_vs_diatance.m",
+      "sha256": "2a1b695df823c7b07b490838f25da2d2e60db853950161c39b8128f97ddd1b28"
+    },
+    {
+      "file": "input/input__original__input__cutoff_Dcell.mat",
+      "target": "input/original/input/cutoff_Dcell.mat",
+      "sha256": "73365635dbd9d58dbe24e88ed351e0be9ad063fe449b9e06dac4b98113040890"
+    },
+    {
+      "file": "input/structureData.mat",
+      "target": "input/original/input/structureData.mat",
+      "sha256": "fd1d83c19eb6b41459d0e2239b8839cf11a772717a49cdd373fbd0741d8c0d98"
+    },
+    {
+      "file": "input/smoothed_polar_vector.mat",
+      "target": "input/smoothed_polar_vector.mat",
+      "sha256": "0d1bb720dee8e1b00a7398ec6b0b0bd4fadce2c22096f90828cb9edbf5b6babf"
+    }
+  ],
+  "commands": [
+    [
+      "code/Main_CutoffNetPolarization.py"
+    ]
+  ],
+  "collect": [
+    {
+      "pattern": "code/versions/v001/output/domain_summary.csv"
+    },
+    {
+      "pattern": "code/versions/v001/output/region_summary.csv"
+    },
+    {
+      "pattern": "code/versions/v001/output/summary.json"
+    },
+    {
+      "pattern": "code/versions/v001/output/site_data.mat"
+    },
+    {
+      "pattern": "code/versions/v001/figures/domain_net_polarization_histogram.png"
+    },
+    {
+      "pattern": "code/versions/v001/figures/domain_net_polarization_stereographic.png"
+    },
+    {
+      "pattern": "code/versions/v001/figures/net_polarization_overview.png"
+    }
+  ]
+}

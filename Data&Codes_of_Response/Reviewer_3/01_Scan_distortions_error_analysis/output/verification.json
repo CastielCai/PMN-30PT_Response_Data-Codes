@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "stage": 1,
+      "entry": "analyze_shift_linearity.py",
+      "exit_code": 0,
+      "seconds": 44.34
+    }
+  ],
+  "result_files": {
+    "output/linearity_metrics.csv": 1,
+    "output/linearity_results.mat": 1,
+    "output/fitted_samples.csv": 1,
+    "output/summary.json": 1,
+    "output/linearity_summary.png": 1
+  },
+  "numeric_checks": [],
+  "seconds": 44.42
+}

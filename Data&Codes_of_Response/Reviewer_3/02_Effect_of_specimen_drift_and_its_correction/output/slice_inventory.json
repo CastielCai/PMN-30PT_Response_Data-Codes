@@ -1,0 +1,15 @@
+{
+  "scope": "Archived reconstruction-slice presentation; full upstream reconstruction is outside this module.",
+  "images": [
+    {
+      "file": "Pb_layer_comparison.png",
+      "width": 3491,
+      "height": 1540
+    },
+    {
+      "file": "B_site_layer_comparison.png",
+      "width": 3497,
+      "height": 1538
+    }
+  ]
+}

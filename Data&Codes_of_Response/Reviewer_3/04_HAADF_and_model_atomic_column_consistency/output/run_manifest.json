@@ -1,0 +1,151 @@
+{
+  "package": "PMNPT 2-D atom-column tracing and RMSD (Figure C)",
+  "version": "1.0",
+  "created_utc": "2026-12-09T11:30:53+00:00",
+  "environment": {
+    "python": "3.14.0",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.0"
+  },
+  "pixel_size_pm": 30.79,
+  "projections": [
+    "01",
+    "05"
+  ],
+  "configuration": {
+    "registration": "masked normalised cross-correlation, rigid rotation + translation",
+    "tracing": {
+      "A": {
+        "fit_halfwidth": 4,
+        "center_limit": 2.5,
+        "sigma_max": 4.5,
+        "min_r2": 0.7
+      },
+      "B": {
+        "fit_halfwidth": 2,
+        "center_limit": 2.0,
+        "sigma_max": 3.0,
+        "min_r2": 0.5
+      }
+    },
+    "pairing": "fixed lattice identity, single common A+B rigid transform per projection",
+    "histogram": "5 pm bins up to 130 pm"
+  },
+  "timings_seconds": {
+    "step 1 - registration": 17.01,
+    "step 2 - tracing": 22.76,
+    "step 3 - pairing and RMSD": 0.47,
+    "step 4 - figure C": 1.11
+  },
+  "total_seconds": 41.37,
+  "verification_status": "PASS",
+  "inputs": [
+    {
+      "path": "input\\images\\experimental_projection_01.npz",
+      "sha256": "aa0082b77c0eec2bb60846fb862bf4c24020008924a6b4aa174fc159a694ea20"
+    },
+    {
+      "path": "input\\images\\experimental_projection_05.npz",
+      "sha256": "2dcc304e0b761666be459add573b27ffbdf1dd00daf2a34f39b88152add51e10"
+    },
+    {
+      "path": "input\\images\\image_index.json",
+      "sha256": "87e4c7405596200bdb46ddb31670af4a417d201e189425d059c9f07928f06473"
+    },
+    {
+      "path": "input\\images\\reference_projection_01.npz",
+      "sha256": "bea7f949eb3a948476478081e3f4b7d1c04345f89db7065754bf5e1c6c561509"
+    },
+    {
+      "path": "input\\images\\reference_projection_05.npz",
+      "sha256": "bf233610f05d2cd41fbce7aed5bdc8684ccb81cf7fa1304cd9633cfc0596430e"
+    },
+    {
+      "path": "input\\model\\projected_columns_01.csv",
+      "sha256": "b51a8ac8b3ac3d47a078991288564a0635538a9783470c7851ae0f14efe57a3d"
+    },
+    {
+      "path": "input\\model\\projected_columns_05.csv",
+      "sha256": "d15ddd2f4129e0dbfba54f49fb421da35fb463a096672720a9ea139af92c380f"
+    },
+    {
+      "path": "input\\reference_results.json",
+      "sha256": "13de740ca9ea6ee84eb345329a180c09e454d039dc36d7e2d74e3669ce672ed6"
+    },
+    {
+      "path": "input\\templates\\lattice.json",
+      "sha256": "549697f14d6be649089cded535e9d7d3ec5252bffb5a5918a790cc611724a80b"
+    },
+    {
+      "path": "input\\templates\\template_projection_01.csv",
+      "sha256": "30477fe6ea60dcba842f2d51756856e9bb154e010f26c3aadf6fceba7a19d7e9"
+    },
+    {
+      "path": "input\\templates\\template_projection_05.csv",
+      "sha256": "a627f24fea91aa8fe7eed03cb0cfe2eed7876a4d94aec1464d69edbe7e773ef9"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "output\\figure_C_caption.txt",
+      "sha256": "4ebc1d24daee061c902ca70deea5cd8810168583caf8b6d038c6c7899a1d858c"
+    },
+    {
+      "path": "output\\figure_C_positional_deviations.pdf",
+      "sha256": "2c6a0e58752b3cce36aafa9615f94649982a6e5368171de073473425b38178ed"
+    },
+    {
+      "path": "output\\figure_C_positional_deviations.png",
+      "sha256": "69da487990ca54971d9aa371157ed5121bf64aa19d60082f26a77b6b191875bc"
+    },
+    {
+      "path": "output\\figure_C_positional_deviations.svg",
+      "sha256": "01fd78bbdf87ef667e6475fb276811b2d4ad69e70831744dfc6b1f8d3b142a1a"
+    },
+    {
+      "path": "output\\histogram_counts.csv",
+      "sha256": "c76799e278b5d965fd8c4714ade6ccc25db1591279ba6d6953d11afc0ee4be1e"
+    },
+    {
+      "path": "output\\paired_deviations.csv",
+      "sha256": "baa95b0acbc35edc8d606f1fd544ddc60f30389634a7fbe34d3c92e0f64585ca"
+    },
+    {
+      "path": "output\\pairing_summary.json",
+      "sha256": "cd19d773115b27ed2a8d7bdedb2b422938b9dda0a0816ea4b72af5a39e64dca5"
+    },
+    {
+      "path": "output\\registration_projection_01.json",
+      "sha256": "05c574d9a1ade3728908be10f1bfe22dc41d1ec0baf71e428a0240bb07187179"
+    },
+    {
+      "path": "output\\registration_projection_05.json",
+      "sha256": "a0e4ae95b4e7696b3c1c3dee2b246482ef139b50db25107006287fc60478f644"
+    },
+    {
+      "path": "output\\rmsd_summary.csv",
+      "sha256": "50c93410f2000b0be005a37e6b2f026e0a6b88f30ee39c3e0d304e3903f987bc"
+    },
+    {
+      "path": "output\\template_registered_projection_01.csv",
+      "sha256": "4d53a28914973c953c3aaa47cf769a4ea3e5a55e2f7ea87df62f74620e3d5edf"
+    },
+    {
+      "path": "output\\template_registered_projection_05.csv",
+      "sha256": "2d88db33244b6a32bd4bc53351c9eb654582698bec5fb3869ef786ea84cda83e"
+    },
+    {
+      "path": "output\\traced_sites_projection_01.csv",
+      "sha256": "67119b1e20b371dc8bfa195b7cdcc65014fed0bd9e87e173b2eb3a79d8b594da"
+    },
+    {
+      "path": "output\\traced_sites_projection_05.csv",
+      "sha256": "e35d53e372c66867779a63e8a674698c825ea78ae08a327353ced430d10d3b2e"
+    },
+    {
+      "path": "output\\verification.json",
+      "sha256": "1a1a4d6d1157714f38609a2e9143198614e88ada8ddef11b4894e37e7298c5b8"
+    }
+  ]
+}

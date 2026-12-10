@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "stage": 1,
+      "entry": "smoothing/POP_comparison/rebuild_pop_comparison.py",
+      "exit_code": 0,
+      "seconds": 11.21
+    },
+    {
+      "stage": 2,
+      "entry": "smoothing/series/compute_series.py",
+      "exit_code": 0,
+      "seconds": 249.39
+    },
+    {
+      "stage": 3,
+      "entry": "raw-smoothed-maps/code/build_POP_cube.py",
+      "exit_code": 0,
+      "seconds": 5.59
+    },
+    {
+      "stage": 4,
+      "entry": "export_before_after.py",
+      "exit_code": 0,
+      "seconds": 1.33
+    }
+  ],
+  "result_files": {
+    "smoothing/POP_comparison/POP_comparison_data.mat": 1,
+    "smoothing/POP_comparison/*.csv": 1,
+    "smoothing/series/kernel_series_summary.csv": 1,
+    "smoothing/series/F_series_curves.csv": 1,
+    "smoothing/series/fit_parameters_and_sensitivity.csv": 1,
+    "smoothing/series/F_series_exact.npz": 1,
+    "raw-smoothed-maps/code/*.png": 2,
+    "before_after_averaging.npz": 1,
+    "before_after_validation.json": 1
+  },
+  "numeric_checks": [
+    "before_after_validation.json: original averaged field matched below 1e-10 pixels"
+  ],
+  "seconds": 266.31
+}

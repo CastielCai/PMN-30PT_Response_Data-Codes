@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "file": "input/baseline.npz",
+      "target": "input/baseline.npz",
+      "sha256": "bda7b2d638d776af8988d03042d204b308a8e4ac8f884289a7fdfe1121ff1983"
+    },
+    {
+      "file": "input/model.mat",
+      "target": "input/model.mat",
+      "sha256": "88152693f203005ee07474a186a284db9fa0b64f0df761598255395b40bd69e5"
+    },
+    {
+      "file": "input/smoothing_operator.npz",
+      "target": "input/smoothing_operator.npz",
+      "sha256": "09928d20756da7aa94e1de7be8e03556592af19d66a3801d59de625bda6fa4c9"
+    },
+    {
+      "file": "src/run_v005.py",
+      "target": "run_v005.py",
+      "sha256": "1433e518f409d09f0baf91e769611e0607f7667fc55f14132fd35dec8f62c578"
+    }
+  ],
+  "commands": [
+    [
+      "run_v005.py",
+      "--repeats",
+      "1000",
+      "--output",
+      "{work}/result_1000"
+    ]
+  ],
+  "collect": [
+    {
+      "pattern": "result_1000/data/realization_metrics.csv"
+    },
+    {
+      "pattern": "result_1000/data/ensemble_metrics.npz"
+    },
+    {
+      "pattern": "result_1000/data/example_realization_000.npz"
+    },
+    {
+      "pattern": "result_1000/summary.json"
+    },
+    {
+      "pattern": "result_1000/figures/F02_spatial_comparison.png"
+    },
+    {
+      "pattern": "result_1000/figures/F04_ensemble_comparison.png"
+    }
+  ]
+}

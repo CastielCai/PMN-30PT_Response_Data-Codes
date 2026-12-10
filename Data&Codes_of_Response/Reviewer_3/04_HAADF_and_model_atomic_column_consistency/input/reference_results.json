@@ -1,0 +1,34 @@
+{
+  "description": "RMSD values of the published analysis, used only for the automated reproducibility check.",
+  "mode": "A-subtraction, A 9x9 fit window, B 5x5 fit window, one common A+B rigid transform per projection",
+  "projection_01": {
+    "A": {
+      "n_pairs": 1284,
+      "rmsd_pm": 21.846801886393038
+    },
+    "B": {
+      "n_pairs": 1074,
+      "rmsd_pm": 21.36313102296666
+    }
+  },
+  "projection_05": {
+    "A": {
+      "n_pairs": 1343,
+      "rmsd_pm": 18.350201859761004
+    },
+    "B": {
+      "n_pairs": 732,
+      "rmsd_pm": 23.3598689955673
+    }
+  },
+  "pooled_01_05": {
+    "A": {
+      "n_pairs": 2627,
+      "rmsd_pm": 20.135242406666404
+    },
+    "B": {
+      "n_pairs": 1806,
+      "rmsd_pm": 22.19410050084192
+    }
+  }
+}

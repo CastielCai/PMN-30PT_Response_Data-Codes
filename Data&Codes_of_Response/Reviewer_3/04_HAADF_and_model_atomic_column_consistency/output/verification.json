@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "n_checks": 12,
+  "n_failed": 0,
+  "max_abs_rmsd_difference_pm": 4.387601393318619e-12,
+  "checks": [
+    {
+      "quantity": "projection 01 A-site RMSD (pm)",
+      "expected": 21.846801886393038,
+      "observed": 21.84680188639571,
+      "difference": 2.6716406864579767e-12,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "quantity": "projection 01 A-site number of pairs",
+      "expected": 1284,
+      "observed": 1284,
+      "difference": 0,
+      "tolerance": 0,
+      "pass": true
+    },
+    {
+      "quantity": "projection 01 B-site RMSD (pm)",
+      "expected": 21.36313102296666,
+      "observed": 21.363131022963486,
+      "difference": 3.1725733151688473e-12,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "quantity": "projection 01 B-site number of pairs",
+      "expected": 1074,
+      "observed": 1074,
+      "difference": 0,
+      "tolerance": 0,
+      "pass": true
+    },
+    {
+      "quantity": "projection 05 A-site RMSD (pm)",
+      "expected": 18.350201859761004,
+      "observed": 18.35020185975786,
+      "difference": 3.1441516057384433e-12,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "quantity": "projection 05 A-site number of pairs",
+      "expected": 1343,
+      "observed": 1343,
+      "difference": 0,
+      "tolerance": 0,
+      "pass": true
+    },
+    {
+      "quantity": "projection 05 B-site RMSD (pm)",
+      "expected": 23.3598689955673,
+      "observed": 23.359868995571688,
+      "difference": 4.387601393318619e-12,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "quantity": "projection 05 B-site number of pairs",
+      "expected": 732,
+      "observed": 732,
+      "difference": 0,
+      "tolerance": 0,
+      "pass": true
+    },
+    {
+      "quantity": "pooled 01+05 A-site RMSD (pm)",
+      "expected": 20.135242406666404,
+      "observed": 20.135242406666357,
+      "difference": 4.618527782440651e-14,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "quantity": "pooled 01+05 A-site number of pairs",
+      "expected": 2627,
+      "observed": 2627,
+      "difference": 0,
+      "tolerance": 0,
+      "pass": true
+    },
+    {
+      "quantity": "pooled 01+05 B-site RMSD (pm)",
+      "expected": 22.19410050084192,
+      "observed": 22.194100500841976,
+      "difference": 5.684341886080802e-14,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "quantity": "pooled 01+05 B-site number of pairs",
+      "expected": 1806,
+      "observed": 1806,
+      "difference": 0,
+      "tolerance": 0,
+      "pass": true
+    }
+  ]
+}

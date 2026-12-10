@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "file": "input/0713C_Regied_shiftData.mat",
+      "target": "0713C_Regied_shiftData.mat",
+      "sha256": "2e499c00c5e80b1361565fa3fffe67ce6b4d3607a87b00dc6dac83680cfa11db"
+    },
+    {
+      "file": "src/analyze_shift_linearity.py",
+      "target": "analyze_shift_linearity.py",
+      "sha256": "69beb893025bec1dba5a5b4f2a023df7c61e2a141e64512181026a3d88800465"
+    }
+  ],
+  "commands": [
+    [
+      "analyze_shift_linearity.py"
+    ]
+  ],
+  "collect": [
+    {
+      "pattern": "output/linearity_metrics.csv"
+    },
+    {
+      "pattern": "output/linearity_results.mat"
+    },
+    {
+      "pattern": "output/fitted_samples.csv"
+    },
+    {
+      "pattern": "output/summary.json"
+    },
+    {
+      "pattern": "output/linearity_summary.png"
+    }
+  ]
+}

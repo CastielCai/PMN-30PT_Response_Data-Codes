@@ -1,0 +1,108 @@
+{
+  "method": "Maximise the masked normalised cross-correlation of the image intensities; rigid rotation plus translation only",
+  "parameters_angle_dx_dy": [
+    -0.015594140138508758,
+    -0.04035875619460122,
+    0.22309788890958984
+  ],
+  "rotation_matrix_row": [
+    [
+      0.9999999629619936,
+      -0.00027216908607418224
+    ],
+    [
+      0.00027216908607418224,
+      0.9999999629619936
+    ]
+  ],
+  "translation_xy": [
+    -0.16051138891560868,
+    0.2967359789724924
+  ],
+  "rotation_center_xy": [
+    270.5,
+    441.5
+  ],
+  "mapping": "p_exp = (p_ref - center) @ R + center + d = p_ref @ R + t; coordinates are 1-based (x, y)",
+  "coarse_shift_xy": [
+    -0.08741822920696975,
+    0.16215493755675262
+  ],
+  "bounds_angle_dx_dy": [
+    [
+      -2.0,
+      2.0
+    ],
+    [
+      -6.087418229206969,
+      5.912581770793031
+    ],
+    [
+      -5.837845062443248,
+      6.162154937556752
+    ]
+  ],
+  "multistart": [
+    {
+      "start_angle_deg": -1.0,
+      "params": [
+        -0.017446947387278727,
+        -0.039841738473517144,
+        0.22755570029084216
+      ],
+      "ncc": 0.9185057693769927
+    },
+    {
+      "start_angle_deg": 0.0,
+      "params": [
+        -0.017446955467534917,
+        -0.03984173770992953,
+        0.22755570659496763
+      ],
+      "ncc": 0.9185057693769929
+    },
+    {
+      "start_angle_deg": 1.0,
+      "params": [
+        -0.017446946925646908,
+        -0.039841740167122115,
+        0.2275556952294313
+      ],
+      "ncc": 0.9185057693769929
+    }
+  ],
+  "refinement": [
+    {
+      "stride": 2,
+      "params": [
+        -0.015673998515212305,
+        -0.040296922412403215,
+        0.22337223560493155
+      ],
+      "ncc": 0.91727742497334
+    },
+    {
+      "stride": 1,
+      "params": [
+        -0.015594140138508758,
+        -0.04035875619460122,
+        0.22309788890958984
+      ],
+      "ncc": 0.9172801039372408
+    }
+  ],
+  "ncc_before": 0.9138670364476308,
+  "ncc_after": 0.9172801039372408,
+  "specimen_mask": {
+    "source": "experimental image only; no atom coordinates enter the objective",
+    "threshold": 9390.371255665254,
+    "n_pixels": 261947,
+    "erosion_iterations": 8,
+    "image_edge_margin_pixel": 25
+  },
+  "projection": "01",
+  "n_template_sites": 2444,
+  "n_template_A": 1291,
+  "n_template_B": 1153,
+  "pixel_size_pm": 30.79
+}

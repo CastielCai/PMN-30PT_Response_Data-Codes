@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MD74 / 实验60 · 同步畴空间互动工具</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6fa;color:#203047;font:14px "Segoe UI","Microsoft YaHei",sans-serif}
+header{padding:21px 28px 17px;background:white;border-bottom:1px solid #dce4ed}
+h1{font-size:24px;font-weight:600;margin:0 0 7px}header p{margin:0;color:#607187}
+.shell{display:grid;grid-template-columns:292px minmax(0,1fr);min-height:calc(100vh - 100px)}
+aside{background:white;border-right:1px solid #dce4ed;padding:21px 22px;max-height:calc(100vh - 100px);overflow-y:auto}
+label.field{display:block;font-weight:600;margin-bottom:9px}
+select,input[type=number]{font:inherit;color:inherit;border:1px solid #b6c4d6;border-radius:6px;background:white;padding:9px}
+select{width:100%;margin-bottom:22px}
+.factor-row{display:flex;align-items:center;gap:12px;margin-bottom:7px}
+input[type=range]{width:100%;accent-color:#294f7f}
+input[type=number]{width:82px;flex-shrink:0}
+.style-group{border-top:1px solid #e1e7ef;padding-top:12px;margin:0 0 16px}
+.style-group summary{margin-bottom:12px}
+.style-group label.field{font-size:13px;margin-bottom:5px}
+.style-row{display:flex;align-items:center;gap:10px;margin:0 0 13px}
+.style-row input[type=number]{width:73px;padding:7px}
+.style-row input[type=color]{width:55px;height:32px;padding:2px;border:1px solid #b6c4d6;border-radius:4px;background:white}
+.style-row output{color:#61738a;font-family:Consolas,monospace;font-size:12px}
+.style-group select{margin-bottom:13px;padding:7px}
+.style-group .hint{margin:-5px 0 10px}
+.hint{font-size:12px;color:#61738a;line-height:1.6;margin:5px 0 21px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:14px 7px;margin:0 0 20px}
+.check{display:flex;align-items:center;gap:6px;line-height:1.4}.check input{accent-color:#294f7f;margin:0}
+button{font:inherit;cursor:pointer;border:1px solid #c7d3e1;border-radius:6px;background:white;color:#243d5f;padding:9px 13px}
+button:hover{filter:brightness(.96)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #3e75b7;outline-offset:2px}
+#reset{margin-bottom:15px}
+.summary{padding:13px;background:#eef3f9;border-radius:7px;line-height:1.7;margin:0 0 15px}
+#motion{font-size:12px;color:#607187;margin-top:7px}
+details{margin-top:12px;line-height:1.7}summary{cursor:pointer;font-weight:600}
+.legend{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:10px}
+.swatch{padding:5px 0;font-size:12px;border:0;min-height:28px}
+.definition{color:#61738a;font-size:12px;border-top:1px solid #e1e7ef;padding-top:14px;margin-top:18px}
+.definition p{margin:0 0 9px}
+main{min-width:0;padding:12px;overflow-x:auto}
+#plot{min-width:680px;height:calc(100vh - 175px);min-height:570px;background:white;border-radius:9px}
+#colorHint{padding:0 12px 8px;color:#52657f;font-size:13px}
+#status{padding:8px 12px;font-size:12px;color:#61738a}
+#error{margin:0 12px 12px;padding:12px;background:#fff0ee;color:#a52a22;border-radius:5px}
+[hidden]{display:none!important}
+@media(max-width:850px){.shell{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid #dce4ed;padding:18px;max-height:none;overflow:visible}
+header{padding:18px}h1{font-size:21px}.controls{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.wide{grid-column:1/-1}
+.definition{display:none}.checks{grid-template-columns:repeat(4,1fr)}#plot{height:650px;min-height:500px}.legend{grid-template-columns:repeat(12,1fr)}}
+@media(max-width:450px){.controls{display:block}.checks{grid-template-columns:1fr 1fr}#plot{height:520px}.legend{grid-template-columns:repeat(7,1fr)}}
+</style>
+<script>__PLOTLY_JS__</script>
+</head><body>
+<header><h1>MD74 / 实验60 · 畴空间分布与 core 邻接</h1><p>同步视角与样式 · 六近邻共面接触：MD 381 对 / 实验 234 对　|　一点代表一个极化格点　|　interface 不显示</p></header>
+<div class="shell"><aside>
+<div class="controls">
+<section><label class="field" for="factor">扩散倍数 a</label>
+<div class="factor-row"><input id="factor" type="range" min="0" max="5" step=".05" value="1" aria-label="扩散倍数滑块">
+<input id="factorNumber" type="number" min="0" max="5" step=".05" value="1.00" aria-label="扩散倍数数值"></div>
+<p class="hint">0：原位　1：扩散1倍　最大：5倍<br>每个畴的位移 = a × (core − 原点)</p></section>
+<section><label class="field" for="color">格点着色</label><select id="color"><option value="domain">每畴统一颜色</option><option value="pop">POP 着色</option></select></section>
+<section class="wide"><label class="field" for="domainMD">MD：畴及其邻居</label><select id="domainMD"><option value="0">全部 74 畴</option></select><label class="field" for="domainEXP">实验：畴及其邻居</label><select id="domainEXP"><option value="0">全部 60 畴</option></select><p class="hint">两侧畴编号独立，无一一对应关系。其余设置对两侧同时生效。</p></section>
+<div class="checks wide">
+<label class="check"><input id="body" type="checkbox" checked>极化格点</label>
+<label class="check"><input id="edges" type="checkbox" checked>邻接连线</label>
+<label class="check"><input id="cores" type="checkbox" checked>core 标记</label>
+<label class="check"><input id="numbers" type="checkbox">core 编号</label>
+<label class="check"><input id="axes" type="checkbox" checked>显示坐标轴</label>
+</div>
+<details class="style-group wide" open><summary>极化格点样式</summary>
+<label class="field" for="pointSize">点大小（px）</label>
+<div class="style-row"><input id="pointSize" type="range" min=".5" max="10" step=".25" value="2.25" aria-label="点大小滑块"><input id="pointSizeNumber" type="number" min=".5" max="10" step=".25" value="2.25" aria-label="点大小数值"></div>
+<label class="field" for="pointEdgeColor">Edge 边缘颜色</label>
+<div class="style-row"><input id="pointEdgeColor" type="color" value="#25364d"><output id="pointEdgeColorValue">#25364d</output></div>
+<label class="field" for="pointEdgeWidth">边缘宽度（px；0 = 无边缘）</label>
+<div class="style-row"><input id="pointEdgeWidth" type="range" min="0" max="3" step=".1" value=".3" aria-label="点边缘宽度滑块"><input id="pointEdgeWidthNumber" type="number" min="0" max="3" step=".1" value=".3" aria-label="点边缘宽度数值"></div>
+<label class="field" for="pointOpacity">点填充不透明度 α</label>
+<div class="style-row"><input id="pointOpacity" type="range" min="0" max="1" step=".05" value="1" aria-label="点不透明度滑块"><input id="pointOpacityNumber" type="number" min="0" max="1" step=".05" value="1" aria-label="点不透明度数值"></div>
+<label class="field" for="pointEdgeOpacity">Edge 边缘不透明度 α</label>
+<div class="style-row"><input id="pointEdgeOpacity" type="range" min="0" max="1" step=".05" value="1" aria-label="边缘不透明度滑块"><input id="pointEdgeOpacityNumber" type="number" min="0" max="1" step=".05" value="1" aria-label="边缘不透明度数值"></div>
+<p class="hint">填充与边缘分别调整；0 = 完全透明，1 = 完全不透明。两侧同步生效。</p>
+</details>
+<details class="style-group wide" open><summary>邻接连线样式</summary>
+<label class="field" for="lineStyle">线型</label><select id="lineStyle"><option value="solid">实线</option><option value="dash">虚线</option><option value="dot">点线</option><option value="dashdot">点划线</option><option value="longdash">长虚线</option><option value="longdashdot">长点划线</option></select>
+<label class="field" for="lineWidth">线粗细（px）</label>
+<div class="style-row"><input id="lineWidth" type="range" min=".5" max="8" step=".25" value="2" aria-label="连线粗细滑块"><input id="lineWidthNumber" type="number" min=".5" max="8" step=".25" value="2" aria-label="连线粗细数值"></div>
+</details>
+<div class="wide"><button id="reset" type="button">恢复默认</button></div>
+</div>
+<div class="summary" aria-live="polite"><div id="detailMD">正在加载 MD74…</div><div id="detailEXP">正在加载实验60…</div><div id="motion"></div></div>
+<details id="legendWrap"><summary>畴编号与颜色</summary><p>MD 74 畴</p><div id="legendMD" class="legend"></div><p>实验 60 畴</p><div id="legendEXP" class="legend"></div><p class="hint">颜色区分各自的畴编号，不表示跨数据对应。</p></details>
+<div class="definition"><p>共同原点 O：针尖底部中心。两组 core 均沿用原分畴保存的 seed 集合中心。core 圆点为放大的定位标记，不是 core 体积。</p>
+<p>各畴整体平移，内部格点间距不变。扩散1倍时，core 到原点的距离为原来的2倍。</p>
+<p>隐藏六近邻异畴接触格点与未分畴区域。MD 保留20,396点；实验保留19,079点。连线由隐藏前、移动前的完整分畴确定。</p>
+<p>点击格点或 core 可查看该畴及其直接邻居。右上角相机按钮可导出当前视图。</p></div>
+</aside><main><div id="error" role="alert" hidden></div><div id="colorHint">两侧共用扩散、着色与点线样式 · 拖动任一侧同步视角</div>
+<div id="plot" role="img" aria-label="MD74与实验60并排三维极化格点和共面畴邻接，拖动任一侧同步旋转缩放"></div><div id="status">正在准备三维视图…</div></main></div>
+<script>const COMPARE_DATA=__DATA_JSON__;</script>
+<script>__SCENE_MODEL_JS__
+__VIEWER_JS__
+CompareViewer.init(COMPARE_DATA);
+</script></body></html>
+

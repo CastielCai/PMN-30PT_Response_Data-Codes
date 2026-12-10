@@ -1,0 +1,9 @@
+{
+  "sites": 36979,
+  "max_abs_difference_from_deposited_averaged_field": 1.1524114995609125e-13,
+  "slice_index_MATLAB": 12,
+  "magnitude_definition": "norm of each local vector",
+  "historical_POP_L1": "L1 norm of occupied-neighbor mean vector within squared lattice radius 6",
+  "manuscript_POP_dot": "local vector dot occupied-neighbor mean vector within squared lattice radius 6",
+  "units": "reconstruction pixels; POP_dot in pixels squared"
+}

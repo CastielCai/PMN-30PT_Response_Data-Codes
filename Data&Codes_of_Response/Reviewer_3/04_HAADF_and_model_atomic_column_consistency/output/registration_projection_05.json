@@ -1,0 +1,108 @@
+{
+  "method": "Maximise the masked normalised cross-correlation of the image intensities; rigid rotation plus translation only",
+  "parameters_angle_dx_dy": [
+    0.053259540401920644,
+    0.18587439740097092,
+    0.34695668123797174
+  ],
+  "rotation_matrix_row": [
+    [
+      0.9999995679643974,
+      0.0009295542042455992
+    ],
+    [
+      -0.0009295542042455992,
+      0.9999995679643974
+    ]
+  ],
+  "translation_xy": [
+    0.5963894442059541,
+    0.09570301270815662
+  ],
+  "rotation_center_xy": [
+    270.5,
+    441.5
+  ],
+  "mapping": "p_exp = (p_ref - center) @ R + center + d = p_ref @ R + t; coordinates are 1-based (x, y)",
+  "coarse_shift_xy": [
+    0.0956404642402428,
+    0.362644552810088
+  ],
+  "bounds_angle_dx_dy": [
+    [
+      -2.0,
+      2.0
+    ],
+    [
+      -5.904359535759757,
+      6.095640464240243
+    ],
+    [
+      -5.637355447189912,
+      6.362644552810088
+    ]
+  ],
+  "multistart": [
+    {
+      "start_angle_deg": -1.0,
+      "params": [
+        0.0541443347858422,
+        0.1862912024354887,
+        0.3497565939648021
+      ],
+      "ncc": 0.9417877238911017
+    },
+    {
+      "start_angle_deg": 0.0,
+      "params": [
+        0.05414442092602773,
+        0.1862914053643098,
+        0.3497568832681898
+      ],
+      "ncc": 0.9417877238910971
+    },
+    {
+      "start_angle_deg": 1.0,
+      "params": [
+        0.0541444202860421,
+        0.18629140742288797,
+        0.3497568847902368
+      ],
+      "ncc": 0.9417877238910971
+    }
+  ],
+  "refinement": [
+    {
+      "stride": 2,
+      "params": [
+        0.05333541593629945,
+        0.18580411623486906,
+        0.3467126112375195
+      ],
+      "ncc": 0.9416672022150289
+    },
+    {
+      "stride": 1,
+      "params": [
+        0.053259540401920644,
+        0.18587439740097092,
+        0.34695668123797174
+      ],
+      "ncc": 0.9416538715455315
+    }
+  ],
+  "ncc_before": 0.9249157316918061,
+  "ncc_after": 0.9416538715455315,
+  "specimen_mask": {
+    "source": "experimental image only; no atom coordinates enter the objective",
+    "threshold": 8872.254551707747,
+    "n_pixels": 252294,
+    "erosion_iterations": 8,
+    "image_edge_margin_pixel": 25
+  },
+  "projection": "05",
+  "n_template_sites": 2608,
+  "n_template_A": 1347,
+  "n_template_B": 1261,
+  "pixel_size_pm": 30.79
+}

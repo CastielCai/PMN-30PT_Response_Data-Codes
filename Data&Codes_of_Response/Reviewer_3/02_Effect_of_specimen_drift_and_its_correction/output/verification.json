@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "stage": 1,
+      "entry": "present_slices.py",
+      "exit_code": 0,
+      "seconds": 0.83
+    }
+  ],
+  "result_files": {
+    "slice_comparison.html": 1,
+    "slice_inventory.json": 1,
+    "Fig_R15.svg": 1
+  },
+  "numeric_checks": [],
+  "seconds": 1.29
+}

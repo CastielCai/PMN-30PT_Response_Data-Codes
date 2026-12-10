@@ -1,0 +1,7 @@
+"""Run the analysis using the shared MD input folder."""
+from pathlib import Path
+import runpy
+
+if __name__ == "__main__":
+    directory = Path(__file__).resolve().parent
+    runpy.run_path(str(directory / "build_compare.py"), run_name="__main__")

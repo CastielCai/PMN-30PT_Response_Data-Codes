@@ -1,0 +1,102 @@
+{
+  "files": [
+    {
+      "file": "src/build_POP_cube.py",
+      "target": "raw-smoothed-maps/code/build_POP_cube.py",
+      "sha256": "0dbc769c6b6ec67a97adf06981867c4d4d3c24d988d05b94cf3bf76818c146c7"
+    },
+    {
+      "file": "input/comparison_data.npz",
+      "target": "raw-smoothed-maps/comparison_data.npz",
+      "sha256": "6d74bfa4f8b1cda44f32f0c06aebabccbecd8f13e300fc4405647220cc910c59"
+    },
+    {
+      "file": "input/Model_output_02_Final_model.mat",
+      "target": "smoothing/08_polar&domain&POP/input/Model_output_02_Final_model.mat",
+      "sha256": "88152693f203005ee07474a186a284db9fa0b64f0df761598255395b40bd69e5"
+    },
+    {
+      "file": "input/Correlation_map.mat",
+      "target": "smoothing/08_polar&domain&POP/output/Correlation_map.mat",
+      "sha256": "4d19ca0a2d19a3d3f30e976f7df4e5208dd06662a5d454d41e9cc3cced0948dc"
+    },
+    {
+      "file": "input/smoothed_polar_vector.mat",
+      "target": "smoothing/08_polar&domain&POP/output/smoothed_polar_vector.mat",
+      "sha256": "0d1bb720dee8e1b00a7398ec6b0b0bd4fadce2c22096f90828cb9edbf5b6babf"
+    },
+    {
+      "file": "src/rebuild_pop_comparison.py",
+      "target": "smoothing/POP_comparison/rebuild_pop_comparison.py",
+      "sha256": "c576624ab5d2548202544c761a7c0e5cc1847e623968fbf3631a1572deb50e0e"
+    },
+    {
+      "file": "input/pointwise.npz",
+      "target": "smoothing/input/pointwise.npz",
+      "sha256": "abc900fd3326f431b996dee428f0c37c8cb31cecef93f6704eb0f21500fcd205"
+    },
+    {
+      "file": "input/F_exact.npz",
+      "target": "smoothing/reference/F_exact.npz",
+      "sha256": "1456bb7a46b08a898201617081db8ef18ab9e229c5aa0eefaa4fd64512636afb"
+    },
+    {
+      "file": "src/compute_series.py",
+      "target": "smoothing/series/compute_series.py",
+      "sha256": "6dba38a4963cd586e94129a766bc8d209681220d031a424bfe3b37fc1a28bdee"
+    },
+    {
+      "file": "src/export_before_after.py",
+      "target": "export_before_after.py",
+      "sha256": "c41e5c61cff77d963a7992bf25ddf59f580cf2f07bd4901ac7402b8f113d3e6d"
+    },
+    {
+      "file": "input/smoothing_operator.npz",
+      "target": "smoothing_operator.npz",
+      "sha256": "09928d20756da7aa94e1de7be8e03556592af19d66a3801d59de625bda6fa4c9"
+    }
+  ],
+  "commands": [
+    [
+      "smoothing/POP_comparison/rebuild_pop_comparison.py"
+    ],
+    [
+      "smoothing/series/compute_series.py"
+    ],
+    [
+      "raw-smoothed-maps/code/build_POP_cube.py"
+    ],
+    [
+      "export_before_after.py"
+    ]
+  ],
+  "collect": [
+    {
+      "pattern": "smoothing/POP_comparison/POP_comparison_data.mat"
+    },
+    {
+      "pattern": "smoothing/POP_comparison/*.csv"
+    },
+    {
+      "pattern": "smoothing/series/kernel_series_summary.csv"
+    },
+    {
+      "pattern": "smoothing/series/F_series_curves.csv"
+    },
+    {
+      "pattern": "smoothing/series/fit_parameters_and_sensitivity.csv"
+    },
+    {
+      "pattern": "smoothing/series/F_series_exact.npz"
+    },
+    {
+      "pattern": "raw-smoothed-maps/code/*.png"
+    },
+    {
+      "pattern": "before_after_averaging.npz"
+    },
+    {
+      "pattern": "before_after_validation.json"
+    }
+  ]
+}

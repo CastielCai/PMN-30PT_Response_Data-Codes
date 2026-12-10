@@ -1,0 +1,90 @@
+DD= 1, d=1.200 nm, N=  6, R3D=4.23456%
+DD= 2, d=1.531 nm, N= 18, R3D=1.35292%
+DD= 3, d=1.786 nm, N= 26, R3D=0.03089%
+DD= 4, d=2.000 nm, N= 32, R3D=0.88604%
+DD= 5, d=2.189 nm, N= 56, R3D=2.53627%
+DD= 6, d=2.360 nm, N= 80, R3D=3.94845%
+DD= 7, d=2.517 nm, N= 80, R3D=4.37740%
+DD= 8, d=2.663 nm, N= 92, R3D=5.11797%
+DD= 9, d=2.800 nm, N=122, R3D=6.33249%
+DD=10, d=2.930 nm, N=146, R3D=7.28251%
+DD=11, d=3.053 nm, N=170, R3D=8.15956%
+DD=12, d=3.171 nm, N=178, R3D=8.64364%
+DD=13, d=3.284 nm, N=202, R3D=9.40845%
+DD=14, d=3.393 nm, N=250, R3D=10.54013%
+DD=15, d=3.498 nm, N=250, R3D=10.82471%
+DD=16, d=3.600 nm, N=256, R3D=11.17017%
+{
+  "reference": "D:\\BaiduSyncdisk\\\u203b\u203b\u203b\u203b\u203bPMNPT\\_response_dc_tmp\\response_dc_nq2bfpe2\\smoothing\\08_polar&domain&POP\\output\\smoothed_polar_vector.mat",
+  "reference_saved_map_max_abs_error": 1.7763568394002505e-15,
+  "pointwise_smooth_max_error": 1.1102230246251565e-15,
+  "pointwise_POP_max_error": 1.7763568394002505e-15,
+  "pointwise_validation_sites": 80,
+  "valid_voxels": 29548,
+  "display_vmax": 3.0,
+  "difference_display_limit": 0.9,
+  "slice_index_MATLAB": 12,
+  "pop_neighborhood_radius_lattice_units": 2.4698178070456938,
+  "expected_neighbor_counts": [
+    6,
+    18,
+    26,
+    32,
+    56,
+    80,
+    80,
+    92,
+    122,
+    146,
+    170,
+    178,
+    202,
+    250,
+    250,
+    256
+  ],
+  "hashes": {
+    "input\\Model_output_02_Final_model.mat": "88152693f203005ee07474a186a284db9fa0b64f0df761598255395b40bd69e5",
+    "output\\smoothed_polar_vector.mat": "0d1bb720dee8e1b00a7398ec6b0b0bd4fadce2c22096f90828cb9edbf5b6babf",
+    "output\\Correlation_map.mat": "4d19ca0a2d19a3d3f30e976f7df4e5208dd06662a5d454d41e9cc3cced0948dc"
+  }
+}
+Series: 128/36979 centers, 0.9s
+Series: 2176/36979 centers, 15.5s
+Series: 4224/36979 centers, 30.0s
+Series: 6272/36979 centers, 44.6s
+Series: 8320/36979 centers, 59.1s
+Series: 10368/36979 centers, 73.3s
+Series: 12416/36979 centers, 87.7s
+Series: 14464/36979 centers, 101.8s
+Series: 16512/36979 centers, 115.5s
+Series: 18560/36979 centers, 129.1s
+Series: 20608/36979 centers, 142.4s
+Series: 22656/36979 centers, 155.5s
+Series: 24704/36979 centers, 168.6s
+Series: 26752/36979 centers, 181.4s
+Series: 28800/36979 centers, 194.1s
+Series: 30848/36979 centers, 206.5s
+Series: 32896/36979 centers, 218.6s
+Series: 34944/36979 centers, 230.6s
+Series: 36979/36979 centers, 242.8s
+             field  k  diameter_label_nm  sigma_nm  support_positions  low_bin  high_bin_exclusive        A      xi_A    xi_nm    offset  peak_fit_R2  fitted_peaks  xi_change_vs_original_percent
+original_reference  0           1.200000  0.333333                 27        9                 599 0.800726 35.509227 3.550923  0.014906     0.994086           112                       0.000000
+               k01  1           1.200000  0.200100                  7        9                 599 0.538991 30.993495 3.099349  0.020039     0.982549           122                     -12.717067
+               k02  2           1.531371  0.276478                 19        9                 599 0.723918 34.322893 3.432289  0.018175     0.991659           108                      -3.340915
+               k03  3           1.785641  0.335917                 27        9                 599 0.802319 35.536951 3.553695  0.014800     0.994100           111                       0.078076
+               k04  4           2.000000  0.386316                 33        9                 599 0.840636 36.261854 3.626185  0.012435     0.995027           109                       2.119525
+               k05  5           2.188854  0.430860                 57        9                 599 0.897250 37.700709 3.770071  0.007645     0.995449           113                       6.171585
+               k06  6           2.359592  0.471211                 81        9                 599 0.934823 39.350474 3.935047  0.000997     0.994990           110                      10.817602
+               k07  7           2.516601  0.508370                 81        9                 599 0.946101 39.763015 3.976301 -0.000704     0.994859           112                      11.979388
+               k08  8           2.662742  0.542992                 93        9                 599 0.966395 40.459786 4.045979 -0.004084     0.994373           110                      13.941614
+               k09  9           2.800000  0.575535                123        9                 599 0.990046 41.678296 4.167830 -0.008977     0.993585           109                      17.373146
+               k10 10           2.929822  0.606333                147        9                 599 1.006718 42.646391 4.264639 -0.012880     0.992927           111                      20.099463
+               k11 11           3.053300  0.635641                171        9                 599 1.020857 43.643578 4.364358 -0.017208     0.992325           111                      22.907712
+               k12 12           3.171281  0.663657                179        9                 599 1.027894 44.061732 4.406173 -0.018569     0.991871           110                      24.085304
+               k13 13           3.284441  0.690536                203        9                 599 1.039513 45.061807 4.506181 -0.023546     0.991198           108                      26.901686
+               k14 14           3.393326  0.716408                251        9                 599 1.056250 46.261626 4.626163 -0.029199     0.990216           110                      30.280580
+               k15 15           3.498387  0.741377                251        9                 599 1.060049 46.584641 4.658464 -0.030626     0.989963           110                      31.190244
+               k16 16           3.600000  0.765532                257        9                 599 1.064417 46.999059 4.699906 -0.032460     0.989666           110                      32.357317
+Validation 0.0 0.0
+{"center_lattice_1based": [24, 13, 24], "cube_low_layer_1based": [16, 5, 16], "cube_high_layer_1based": [32, 21, 32], "side_cells": 17, "side_nominal_nm": 6.800000000000001, "cube_occupied_sites": 4913, "cube_all_sites_in_valid_inner": true, "geometry_shared": true, "color_limits": [0.0026167799892840024, 2.594545028509772], "POP": "Manuscript dot-product POP already calculated; no new scalar smoothing. Face color equals source occupied-cell POP; no gradient shading or added interpolation.", "surface": "Exact exposed voxel faces, closed six-face extracted cube; supplementary sample cutaway removes X>=centerX,Y>=centerY,Z>=centerZ to show3 central interior surfaces.", "units": "Nominal lattice spacing0.4nm for geometry; displacement POP in pixel squared, not calibrated polarization units.", "cube_available_complete_inner_side_cells": [3, 5, 7, 9, 11, 13, 15, 17, 19, 21], "manual_labels_unchanged": true, "color_mapping": "Linear numeric colorbar; viridis color positions remapped t -> sqrt(t), extending bright colors toward lower POP. Values and endpoints unchanged; identical on both samples.", "brightness_gamma": 0.5, "display_labels": ["d = 1.200 nm", "d = 2.663 nm"], "reference_label_definition": "1.200nm is original3x3x3 cube support width;2.663nm is existing k8 scan diameter label. Neither denotes Gaussian sigma."}

@@ -1,0 +1,34 @@
+{
+  "pixel_size_pm": 30.79,
+  "coordinate_convention": "1-based pixel centres; x = column, y = row",
+  "projections": {
+    "01": {
+      "image_shape_yx": [
+        882,
+        540
+      ],
+      "tilt_series_index_1based": 12,
+      "experimental_sha256_float32": "0078ff651db1c6e515ad7f633c5e9158b43d3d04bd503ebc70d386aa270e2a73",
+      "reference_sha256_float32": "9f81a05483ffbbff497041c3d85ae8f7fa1bac1d2aad43a95448dcaed08951f9",
+      "acquisition_angles_zyx_deg": [
+        0.019999999552965164,
+        -47.040000915527344,
+        0.4400000274181366
+      ]
+    },
+    "05": {
+      "image_shape_yx": [
+        882,
+        540
+      ],
+      "tilt_series_index_1based": 57,
+      "experimental_sha256_float32": "6740df62d25a672359061b08611486e9ec0889295d7da963b9a94e91d4829208",
+      "reference_sha256_float32": "95f974d94c93596ef264d586abbf80708f624b7e2f330a541017cc2699f62b41",
+      "acquisition_angles_zyx_deg": [
+        -0.029999999329447746,
+        44.84000015258789,
+        -0.5099999904632568
+      ]
+    }
+  }
+}

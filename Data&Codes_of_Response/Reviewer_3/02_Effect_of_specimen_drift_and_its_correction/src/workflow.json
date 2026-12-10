@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "file": "input/Pb_layer_comparison.png",
+      "target": "input/Pb_layer_comparison.png",
+      "sha256": "3dc627a79b3322dd2682b33521bff58d616231e6da297c8121c706fb07290a6c"
+    },
+    {
+      "file": "input/B_site_layer_comparison.png",
+      "target": "input/B_site_layer_comparison.png",
+      "sha256": "3df17ad6a3211e952d8cee1e813aa2218fbd0df4151a81a3371cc0a65a3e14fe"
+    },
+    {
+      "file": "input/Fig_R15.svg",
+      "target": "input/Fig_R15.svg",
+      "sha256": "3f1de6b3c9772cc63f7ae750d28595b6b58237608891293c50741b841aef6e9c"
+    },
+    {
+      "file": "src/present_slices.py",
+      "target": "present_slices.py",
+      "sha256": "701b9e84d4cfcfa601847bd9758d9d3c4ca8d1cf75bb0639b6eeafdb4af177dc"
+    }
+  ],
+  "commands": [
+    [
+      "present_slices.py"
+    ]
+  ],
+  "collect": [
+    {
+      "pattern": "slice_comparison.html"
+    },
+    {
+      "pattern": "slice_inventory.json"
+    },
+    {
+      "pattern": "Fig_R15.svg"
+    }
+  ]
+}

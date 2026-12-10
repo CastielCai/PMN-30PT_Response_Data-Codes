@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "stage": 1,
+      "entry": "code/Main_CutoffNetPolarization.py",
+      "exit_code": 0,
+      "seconds": 7.57
+    }
+  ],
+  "result_files": {
+    "code/versions/v001/output/domain_summary.csv": 1,
+    "code/versions/v001/output/region_summary.csv": 1,
+    "code/versions/v001/output/summary.json": 1,
+    "code/versions/v001/output/site_data.mat": 1,
+    "code/versions/v001/figures/domain_net_polarization_histogram.png": 1,
+    "code/versions/v001/figures/domain_net_polarization_stereographic.png": 1,
+    "code/versions/v001/figures/net_polarization_overview.png": 1
+  },
+  "numeric_checks": [],
+  "seconds": 7.67
+}

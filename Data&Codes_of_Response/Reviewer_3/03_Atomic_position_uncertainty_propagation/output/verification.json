@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "stage": 1,
+      "entry": "run_v005.py",
+      "exit_code": 0,
+      "seconds": 46.49
+    }
+  ],
+  "result_files": {
+    "result_1000/data/realization_metrics.csv": 1,
+    "result_1000/data/ensemble_metrics.npz": 1,
+    "result_1000/data/example_realization_000.npz": 1,
+    "result_1000/summary.json": 1,
+    "result_1000/figures/F02_spatial_comparison.png": 1,
+    "result_1000/figures/F04_ensemble_comparison.png": 1
+  },
+  "numeric_checks": [],
+  "seconds": 46.58
+}
