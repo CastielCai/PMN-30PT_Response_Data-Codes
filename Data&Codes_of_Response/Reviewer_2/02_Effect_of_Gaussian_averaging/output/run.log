@@ -15,7 +15,7 @@ DD=14, d=3.393 nm, N=250, R3D=10.54013%
 DD=15, d=3.498 nm, N=250, R3D=10.82471%
 DD=16, d=3.600 nm, N=256, R3D=11.17017%
 {
-  "reference": "D:\\BaiduSyncdisk\\\u203b\u203b\u203b\u203b\u203bPMNPT\\_response_dc_tmp\\response_dc_nq2bfpe2\\smoothing\\08_polar&domain&POP\\output\\smoothed_polar_vector.mat",
+  "reference": "C:\\Users\\49618\\AppData\\Local\\Temp\\response_dc_db2339xc\\smoothing\\08_polar&domain&POP\\output\\smoothed_polar_vector.mat",
   "reference_saved_map_max_abs_error": 1.7763568394002505e-15,
   "pointwise_smooth_max_error": 1.1102230246251565e-15,
   "pointwise_POP_max_error": 1.7763568394002505e-15,
@@ -49,25 +49,25 @@ DD=16, d=3.600 nm, N=256, R3D=11.17017%
     "output\\Correlation_map.mat": "4d19ca0a2d19a3d3f30e976f7df4e5208dd06662a5d454d41e9cc3cced0948dc"
   }
 }
-Series: 128/36979 centers, 0.9s
-Series: 2176/36979 centers, 15.5s
-Series: 4224/36979 centers, 30.0s
-Series: 6272/36979 centers, 44.6s
-Series: 8320/36979 centers, 59.1s
-Series: 10368/36979 centers, 73.3s
-Series: 12416/36979 centers, 87.7s
-Series: 14464/36979 centers, 101.8s
-Series: 16512/36979 centers, 115.5s
-Series: 18560/36979 centers, 129.1s
-Series: 20608/36979 centers, 142.4s
-Series: 22656/36979 centers, 155.5s
-Series: 24704/36979 centers, 168.6s
-Series: 26752/36979 centers, 181.4s
-Series: 28800/36979 centers, 194.1s
-Series: 30848/36979 centers, 206.5s
-Series: 32896/36979 centers, 218.6s
-Series: 34944/36979 centers, 230.6s
-Series: 36979/36979 centers, 242.8s
+Series: 128/36979 centers, 1.4s
+Series: 2176/36979 centers, 23.9s
+Series: 4224/36979 centers, 45.6s
+Series: 6272/36979 centers, 66.6s
+Series: 8320/36979 centers, 87.1s
+Series: 10368/36979 centers, 107.4s
+Series: 12416/36979 centers, 127.7s
+Series: 14464/36979 centers, 147.6s
+Series: 16512/36979 centers, 167.2s
+Series: 18560/36979 centers, 186.7s
+Series: 20608/36979 centers, 205.8s
+Series: 22656/36979 centers, 224.6s
+Series: 24704/36979 centers, 243.2s
+Series: 26752/36979 centers, 261.7s
+Series: 28800/36979 centers, 279.5s
+Series: 30848/36979 centers, 297.2s
+Series: 32896/36979 centers, 314.4s
+Series: 34944/36979 centers, 331.4s
+Series: 36979/36979 centers, 348.8s
              field  k  diameter_label_nm  sigma_nm  support_positions  low_bin  high_bin_exclusive        A      xi_A    xi_nm    offset  peak_fit_R2  fitted_peaks  xi_change_vs_original_percent
 original_reference  0           1.200000  0.333333                 27        9                 599 0.800726 35.509227 3.550923  0.014906     0.994086           112                       0.000000
                k01  1           1.200000  0.200100                  7        9                 599 0.538991 30.993495 3.099349  0.020039     0.982549           122                     -12.717067
@@ -88,3 +88,7 @@ original_reference  0           1.200000  0.333333                 27        9  
                k16 16           3.600000  0.765532                257        9                 599 1.064417 46.999059 4.699906 -0.032460     0.989666           110                      32.357317
 Validation 0.0 0.0
 {"center_lattice_1based": [24, 13, 24], "cube_low_layer_1based": [16, 5, 16], "cube_high_layer_1based": [32, 21, 32], "side_cells": 17, "side_nominal_nm": 6.800000000000001, "cube_occupied_sites": 4913, "cube_all_sites_in_valid_inner": true, "geometry_shared": true, "color_limits": [0.0026167799892840024, 2.594545028509772], "POP": "Manuscript dot-product POP already calculated; no new scalar smoothing. Face color equals source occupied-cell POP; no gradient shading or added interpolation.", "surface": "Exact exposed voxel faces, closed six-face extracted cube; supplementary sample cutaway removes X>=centerX,Y>=centerY,Z>=centerZ to show3 central interior surfaces.", "units": "Nominal lattice spacing0.4nm for geometry; displacement POP in pixel squared, not calibrated polarization units.", "cube_available_complete_inner_side_cells": [3, 5, 7, 9, 11, 13, 15, 17, 19, 21], "manual_labels_unchanged": true, "color_mapping": "Linear numeric colorbar; viridis color positions remapped t -> sqrt(t), extending bright colors toward lower POP. Values and endpoints unchanged; identical on both samples.", "brightness_gamma": 0.5, "display_labels": ["d = 1.200 nm", "d = 2.663 nm"], "reference_label_definition": "1.200nm is original3x3x3 cube support width;2.663nm is existing k8 scan diameter label. Neither denotes Gaussian sigma."}
+R11 field check 1.1524114995609125e-13
+unsmoothed: xi=27.52438307 Å (129 fitted peaks)
+d1p200nm: xi=35.50922658 Å (112 fitted peaks)
+d2p663nm: xi=40.45978603 Å (110 fitted peaks)

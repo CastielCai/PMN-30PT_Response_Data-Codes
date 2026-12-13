@@ -84,7 +84,9 @@ Run [main.m](./09_Stability_analysis/Coordinate_uncertainty/main.m) to propagate
 
 **Folder** [Gaussian_kernel_sensitivity](./09_Stability_analysis/Gaussian_kernel_sensitivity/)
 
-Run [main.m](./09_Stability_analysis/Gaussian_kernel_sensitivity/main.m) to compare Gaussian averaging kernels 1.20 and 2.66 nm in diameter (Fig. 2D and fig. S12). The radial correlation functions, fitted correlation lengths, and POP for the wider kernel are saved in `output/gaussian_comparison.mat`.
+Run [main.m](./09_Stability_analysis/Gaussian_kernel_sensitivity/main.m) to compare Gaussian averaging kernels 1.20 and 2.66 nm in diameter (Fig. 2D and fig. S12). Fig. S12 (also Fig. R12) additionally shows the unsmoothed field. The fitted correlation lengths are 27.52, 35.51 and 40.46 Å, respectively. In `output/gaussian_comparison.mat`, `F` and `xi_A` retain the 1.20 and 2.66 nm columns in that order. `F_unsmoothed` and `xi_A_unsmoothed` store the added curve and correlation length. The file also contains POP for the wider kernel.
+
+`output/Fig_S12.png` is the submitted figure. `output/Fig_R12B_Fr_data.csv` contains the three curves, fitted-peak flags and fitted envelopes shown in panel B. Running the script writes `output/Fig_S12B_Fr_reproduced.csv`.
 
 ### [10. Polar order and spatial correlations](./10_Polar_order_and_spatial_correlations/)
 

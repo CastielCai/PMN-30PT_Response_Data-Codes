@@ -104,7 +104,9 @@ Run `main.py` to apply 1,000 coordinate perturbations to the deposited atomic mo
 
 Run `main.py` to recalculate the local-average fields and POP, the kernel-width series and polar–polar correlations, and the matched-cut 3D POP maps. Inputs comprise the atomic model, reference field/maps and the fixed comparison arrays. The 1.20 and 2.66 nm kernels used in R12 are part of the 16-kernel series.
 
-`before_after_averaging.npz` contains the raw and original 3 × 3 × 3 averaged fields, their magnitudes, and the historical L1 and manuscript dot-product POP under explicit separate keys for R11. The recalculated averaged field is checked against the deposited field. `POP_comparison_data.mat` contains the kernel-dependent fields and POP. `kernel_series_summary.csv`, `F_series_curves.csv` and `fit_parameters_and_sensitivity.csv` contain the correlation statistics and fits. The two displayed correlation lengths are approximately 35.51 and 40.46 Å. The deposited R11/R12 figures are in `output/` alongside the numerical results.
+`before_after_averaging.npz` contains the raw and original 3 × 3 × 3 averaged fields, their magnitudes, and the historical L1 and manuscript dot-product POP under explicit separate keys for R11. The recalculated averaged field is checked against the deposited field. `POP_comparison_data.mat` contains the kernel-dependent fields and POP. `kernel_series_summary.csv`, `F_series_curves.csv` and `fit_parameters_and_sensitivity.csv` contain the correlation statistics and fits. The deposited R11/R12 figures are in `output/` alongside the numerical results.
+
+Fig. R12B compares the unsmoothed field and the fields averaged with the 1.20 and 2.66 nm kernels. Exponential fits to the selected local maxima of F(r) yield correlation lengths of 27.52, 35.51 and 40.46 Å, respectively. `output/Fig_R12B_Fr_data.csv` contains the three submitted curves, fitted-peak flags and envelopes. The workflow regenerates these quantities in `output/Fig_R12B_Fr_reproduced.csv`.
 
 ### Reviewer 3
 

@@ -54,6 +54,11 @@
       "file": "input/smoothing_operator.npz",
       "target": "smoothing_operator.npz",
       "sha256": "09928d20756da7aa94e1de7be8e03556592af19d66a3801d59de625bda6fa4c9"
+    },
+    {
+      "file": "src/compute_fig_r12b.py",
+      "target": "compute_fig_r12b.py",
+      "sha256": "326d8527d06657936aaeda7461f34c6852ea69fe07aa548982d295655b6e9b91"
     }
   ],
   "commands": [
@@ -68,6 +73,9 @@
     ],
     [
       "export_before_after.py"
+    ],
+    [
+      "compute_fig_r12b.py"
     ]
   ],
   "collect": [
@@ -97,6 +105,9 @@
     },
     {
       "pattern": "before_after_validation.json"
+    },
+    {
+      "pattern": "Fig_R12B_Fr_reproduced.csv"
     }
   ]
 }
